@@ -1,5 +1,13 @@
 # Cambios
 
+## 0.4.0
+
+- Cinco héroes nuevos: Licuacheco, Federico, Tropicoco, Alex Loro y Lechuza
+- Ya hay dos héroes por color para armar tu equipo
+- Si ya tenías partida, los nuevos llegan al nivel de tu héroe más bajo
+- Ondas de voz, cocos, notas y otros efectos nuevos
+- Pantalla de equipo y de victoria mejor acomodadas en computadora y celular
+
 ## 0.3.0
 
 - Un nivel nuevo: el Panteón de las Velas. Ya son cuatro niveles y el jefe

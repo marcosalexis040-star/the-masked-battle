@@ -1,5 +1,7 @@
 # The Masked Battle
 
+![Los diez héroes de The Masked Battle](portada.jpg)
+
 RPG de gemas por turnos. Se juega en el navegador, en computadora o celular, sin instalar nada.
 
 **[Jugar](https://marcosalexis040-star.github.io/the-masked-battle/)**
@@ -10,6 +12,18 @@ RPG de gemas por turnos. Se juega en el navegador, en computadora o celular, sin
 - Une 4 o más y nace una gema especial. Al explotarla, su héroe usa la habilidad.
 - Cada gema da 1 de maná. Con el maná lleno, toca el retrato y lanza el especial.
 - Las uniones grandes y las cadenas juntan aplausos, que suben la fuerza de todo el equipo.
+
+## Héroes
+
+Hay diez, dos por color. En cada pelea va uno de cada color.
+
+| Color | Héroes |
+|---|---|
+| Rojo | Monstruo, Licuacheco |
+| Azul | Zorro, Federico |
+| Amarillo | Xolo, Tropicoco |
+| Verde | Capibara, Alex Loro |
+| Morado | Catrina, Lechuza |
 
 ## Actualizaciones
 
