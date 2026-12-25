@@ -1,5 +1,9 @@
 # Cambios
 
+## 0.4.1
+
+- Pantalla de carga con avance desde el primer momento
+
 ## 0.4.0
 
 - Cinco héroes nuevos: Licuacheco, Federico, Tropicoco, Alex Loro y Lechuza
