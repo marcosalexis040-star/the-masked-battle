@@ -1,6 +1,6 @@
 # The Masked Battle
 
-![Los diez héroes de The Masked Battle](portada.jpg)
+![Los héroes de The Masked Battle](portada.jpg)
 
 RPG de gemas por turnos. Se juega en el navegador, en computadora o celular, sin instalar nada.
 
@@ -13,17 +13,21 @@ RPG de gemas por turnos. Se juega en el navegador, en computadora o celular, sin
 - Cada gema da 1 de maná. Con el maná lleno, toca el retrato y lanza el especial.
 - Las uniones grandes y las cadenas juntan aplausos, que suben la fuerza de todo el equipo.
 
+## El barrio
+
+Son diez lugares, cada uno con su escenario y su música: Callejón de los Faroles, Mercado de Máscaras, Canal de las Flores, Feria Apagada, Arena Quebradora, Azoteas del Barrio, Estación Sin Nombre, Panteón de las Velas, Taller de las Caras y Teatro de Don Telón. Hay jefe en el quinto y en el décimo.
+
 ## Héroes
 
-Hay diez, dos por color. En cada pelea va uno de cada color.
+En cada pelea va uno de cada color.
 
 | Color | Héroes |
 |---|---|
-| Rojo | Monstruo, Licuacheco |
-| Azul | Zorro, Federico |
+| Rojo | Monstruo, Licuacheco, Jalapeño |
+| Azul | Zorro, Federico, Cerbero |
 | Amarillo | Xolo, Tropicoco |
-| Verde | Capibara, Alex Loro |
-| Morado | Catrina, Lechuza |
+| Verde | Capibara, Alex Loro, Tortuga |
+| Morado | Catrina, Lechuza, Carmela Tarantela |
 
 ## Actualizaciones
 

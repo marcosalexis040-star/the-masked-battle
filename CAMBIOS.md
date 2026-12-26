@@ -1,5 +1,16 @@
 # Cambios
 
+## 0.5.0
+
+- Zona nueva de 10 lugares con dos jefes: El Quebranta y Don Telón
+- Cuatro héroes nuevos: Cerbero, Jalapeño, Tortuga y Carmela Tarantela
+- Brazos, codos y manos corregidos en todos los personajes
+- Un tema musical propio para cada lugar
+- Efectos de sonido rehechos, con variantes para que no suenen iguales
+- Ilustraciones nuevas en la pantalla de carga y en la de inicio
+- Tres enemigos nuevos y mapa del barrio más grande
+- Tu partida se conserva: cada estrella pasa a su lugar en el mapa nuevo
+
 ## 0.4.1
 
 - Pantalla de carga con avance desde el primer momento
