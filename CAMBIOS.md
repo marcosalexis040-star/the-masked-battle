@@ -1,5 +1,10 @@
 # Cambios
 
+## 0.6.1
+
+- El botón de inicio vuelve a su lugar y ya no tapa a los héroes
+- En teléfonos bajitos se ve el poder del equipo
+
 ## 0.6.0
 
 - Diez héroes nuevos: Avispa, Milagrito, Carroñero, Gárgola, Girasol, Pixel Boy, Camaleón, Slash, Namasté y Hienyfer. Ya son 25
