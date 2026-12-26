@@ -1,5 +1,11 @@
 # Cambios
 
+## 0.5.2
+
+- Al terminar la pelea sale todo tu equipo: celebrando si ganaste, en el piso si perdiste
+- El Quebranta ya sale con su nombre y su foto, no con los de Don Telón
+- Pantalla de resultado más clara en el celular
+
 ## 0.5.1
 
 - Nueva heroína: Ranastacia, de gema topacio. Cura a todos y levanta a los caídos
