@@ -1,5 +1,11 @@
 # Cambios
 
+## 0.5.1
+
+- Nueva heroína: Ranastacia, de gema topacio. Cura a todos y levanta a los caídos
+- Ilustraciones de inicio y de carga con los 15 héroes
+- Si ya jugabas, te llega al nivel de tu héroe más bajo
+
 ## 0.5.0
 
 - Zona nueva de 10 lugares con dos jefes: El Quebranta y Don Telón

@@ -25,7 +25,7 @@ En cada pelea va uno de cada color.
 |---|---|
 | Rojo | Monstruo, Licuacheco, Jalapeño |
 | Azul | Zorro, Federico, Cerbero |
-| Amarillo | Xolo, Tropicoco |
+| Amarillo | Xolo, Tropicoco, Ranastacia |
 | Verde | Capibara, Alex Loro, Tortuga |
 | Morado | Catrina, Lechuza, Carmela Tarantela |
 
