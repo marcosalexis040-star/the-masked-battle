@@ -1,5 +1,14 @@
 # Cambios
 
+## 0.6.0
+
+- Diez héroes nuevos: Avispa, Milagrito, Carroñero, Gárgola, Girasol, Pixel Boy, Camaleón, Slash, Namasté y Hienyfer. Ya son 25
+- Cinco lugares nuevos en El otro lado, con su propio mapa, música, enemigos y jefe: Don Nadie
+- Cinemática de bienvenida, que se puede saltar y volver a ver desde el inicio
+- El avance de todos empieza de cero con esta versión. Se conservan los ajustes de música y efectos
+- Imágenes nuevas de inicio y de carga con los 25 héroes
+- El juego ahora viene en piezas: al actualizar solo se baja lo que cambió
+
 ## 0.5.2
 
 - Al terminar la pelea sale todo tu equipo: celebrando si ganaste, en el piso si perdiste
