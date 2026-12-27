@@ -1,5 +1,10 @@
 # Cambios
 
+## 0.7.1
+
+- Las escenas corren sin tirones mientras van llegando los personajes
+- En celular se cuida más la memoria
+
 ## 0.7.0
 
 - Diez héroes nuevos: Alfiletero, Beto Batazo, Lele, Minotauro, Pantera, Rey Egipcio, Dientes, Elvestruz, Shiba Moon y Freddie Verdury. Ya son 35
