@@ -1,5 +1,10 @@
 # Cambios
 
+## 0.7.2
+
+- Los personajes llegan el doble de rápido
+- Mientras llegan, se cuenta la leyenda del barrio, y se puede saltar
+
 ## 0.7.1
 
 - Las escenas corren sin tirones mientras van llegando los personajes
