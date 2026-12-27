@@ -1,5 +1,17 @@
 # Cambios
 
+## 0.7.0
+
+- Diez héroes nuevos: Alfiletero, Beto Batazo, Lele, Minotauro, Pantera, Rey Egipcio, Dientes, Elvestruz, Shiba Moon y Freddie Verdury. Ya son 35
+- La historia completa: cinco capítulos con sus escenas, pláticas antes y después de cada pelea, y un final
+- Diez lugares nuevos en dos zonas, El monte de copal y La noche de las polillas, cada uno con su música
+- Dos jefes nuevos, El Inconcluso y la Reina Polilla, y cuatro rivales más
+- El Libro de las caras: el cuento, los 25 vecinos que vas rescatando y los rivales
+- Cada héroe cuenta quién es, y al llegar al nivel 8 suelta un recuerdo
+- El juego abre mucho más rápido: los personajes van llegando mientras juegas
+- Ilustraciones de inicio y de carga con los 35
+- Tu avance se conserva
+
 ## 0.6.1
 
 - El botón de inicio vuelve a su lugar y ya no tapa a los héroes
